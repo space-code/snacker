@@ -10,7 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 <!-- git-cliff: end of header -->
+## [Unreleased]
 
+### Miscellaneous Tasks
+- Update runners
+  - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#70](https://github.com/space-code/snacker/pull/70).
 
 ## [1.0.1](https://github.com/space-code/snacker/releases/tag/1.0.1)
 
@@ -62,5 +66,6 @@ Released on 2025-03-24. All issues associated with this milestone can be found u
 - Implement `Snacker`
   - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#1](https://github.com/space-code/snacker/pull/1).
 
+[unreleased]: https://github.com/space-code/snacker/compare/1.0.1..HEAD
 [1.0.1]: https://github.com/space-code/snacker/compare/1.0.0..1.0.1
 
